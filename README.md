@@ -1,6 +1,6 @@
 # byte-golf-tsv-sort
 
-Smallest Node 22 program that sorts TSV rows by the second column in
+Small Node 22 program sorting TSV rows by the second column in
 numeric-aware order: digit runs compare by value at any length, other
 characters by code, equal keys keep input order. Reads the one file in
 `/input`, writes the matching file in `/output`. Run: `node main.ts`.

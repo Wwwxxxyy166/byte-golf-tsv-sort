@@ -1,5 +1,5 @@
-// Design notes: stable sort by field two; digit runs compare by stripped
-// length then text (any magnitude), other chars by code, prefix first.
+// Stable sort by column two; digit runs compare by value at any
+// magnitude (stripped length, then text), other chars by code.
 import{readFileSync as R,writeFileSync as W,readdirSync as D}from"fs";
 let f=D("/input")[0],a=R("/input/"+f,"utf8").split("\n");a.pop();
 let n=(c:string)=>c>="0"&&c<="9",k=(r:string)=>r.split("\t")[1];
